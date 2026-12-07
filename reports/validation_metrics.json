@@ -1,0 +1,66 @@
+{
+  "logistic_baseline": {
+    "macro_f1": 0.7976717906405266,
+    "precision": 0.7978723404255319,
+    "recall": 0.7281553398058253,
+    "accuracy": 0.8041666666666667,
+    "confusion_matrix": [
+      [
+        118,
+        19
+      ],
+      [
+        28,
+        75
+      ]
+    ]
+  },
+  "logistic_derived": {
+    "macro_f1": 0.8056680161943319,
+    "precision": 0.8152173913043478,
+    "recall": 0.7281553398058253,
+    "accuracy": 0.8125,
+    "confusion_matrix": [
+      [
+        120,
+        17
+      ],
+      [
+        28,
+        75
+      ]
+    ]
+  },
+  "random_forest": {
+    "macro_f1": 0.7581310123683005,
+    "precision": 0.7926829268292683,
+    "recall": 0.6310679611650486,
+    "accuracy": 0.7708333333333334,
+    "confusion_matrix": [
+      [
+        120,
+        17
+      ],
+      [
+        38,
+        65
+      ]
+    ]
+  },
+  "gradient_boosting": {
+    "macro_f1": 0.7473684210526317,
+    "precision": 0.7586206896551724,
+    "recall": 0.6407766990291263,
+    "accuracy": 0.7583333333333333,
+    "confusion_matrix": [
+      [
+        116,
+        21
+      ],
+      [
+        37,
+        66
+      ]
+    ]
+  }
+}

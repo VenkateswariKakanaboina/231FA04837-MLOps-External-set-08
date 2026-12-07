@@ -1,0 +1,35 @@
+{
+  "base_features": [
+    "discharge_pressure",
+    "motor_temperature",
+    "vibration",
+    "duty_cycle",
+    "days_since_service",
+    "filter_pressure_drop",
+    "cooling_airflow",
+    "standby_compressor"
+  ],
+  "derived_features": [
+    "temperature_duty_load",
+    "wear_cooling_index",
+    "pressure_vibration_index"
+  ],
+  "feature_columns": [
+    "discharge_pressure",
+    "motor_temperature",
+    "vibration",
+    "duty_cycle",
+    "days_since_service",
+    "filter_pressure_drop",
+    "cooling_airflow",
+    "standby_compressor",
+    "temperature_duty_load",
+    "wear_cooling_index",
+    "pressure_vibration_index"
+  ],
+  "transform": "features.add_features",
+  "excluded_columns": [
+    "record_id",
+    "unscheduled_stop"
+  ]
+}
